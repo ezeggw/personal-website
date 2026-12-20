@@ -1,0 +1,106 @@
+# ============================================
+# 网站项目通用 .gitignore
+# ============================================
+
+# ---------- 依赖 ----------
+node_modules/
+bower_components/
+jspm_packages/
+.pnp/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+vendor/
+
+# ---------- 构建产物 / 缓存 ----------
+dist/
+build/
+out/
+.output/
+.next/
+.nuxt/
+.gatsby/
+.cache/
+.parcel-cache/
+.temp/
+.tmp/
+public/build/
+storybook-static/
+*.tsbuildinfo
+
+# ---------- 环境变量 / 密钥 ----------
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# ---------- 日志 ----------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---------- 测试 / 覆盖率 ----------
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+cypress/screenshots/
+cypress/videos/
+
+# ---------- 静态资源缓存 ----------
+.cache-loader/
+.eslintcache
+.stylelintcache
+*.cache
+
+# ---------- 编辑器 / IDE ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.history/
+
+# ---------- 操作系统 ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------- 部署 / 本地工具 ----------
+.vercel/
+.netlify/
+.firebase/
+.serverless/
+.terraform/
+*.tfstate
+*.tfstate.*
+.dev.vars
+
+# ---------- 其他 ----------
+*.pid
+*.seed
+*.tgz
