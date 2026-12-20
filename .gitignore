@@ -104,3 +104,7 @@ $RECYCLE.BIN/
 *.pid
 *.seed
 *.tgz
+
+# ---------- 本地 AI 技能 / 工具 ----------
+.agents/
+skills-lock.json

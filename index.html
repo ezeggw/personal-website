@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ezeggw 的个人主页｜碳基模型观察笔记</title>
+  <meta name="description" content="一个怪怪的人类的个人主页：自称 2B 参数的碳基小模型，会吃饭、睡觉、遵循生物本能，正在白日梦里做一款达到自己预期的游戏。">
+  <meta name="author" content="ezeggw">
+  <meta name="theme-color" content="#e8eef4">
+  <link rel="canonical" href="https://ezeggw.github.io/personal-website/">
+
+  <!-- Open Graph（如果以后绑定了自定义域名或改了部署地址，记得同步修改这里的 URL） -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ezeggw 的个人主页">
+  <meta property="og:title" content="ezeggw 的个人主页｜碳基模型观察笔记">
+  <meta property="og:description" content="一个怪怪的人类的个人主页：自称 2B 参数的碳基小模型，会吃饭、睡觉、遵循生物本能，正在白日梦里做一款达到自己预期的游戏。">
+  <meta property="og:url" content="https://ezeggw.github.io/personal-website/">
+  <meta property="og:image" content="https://ezeggw.github.io/personal-website/image/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="碳基模型观察笔记：一个怪怪的人类，自称 2B 参数">
+
+  <!-- Twitter / X 卡片 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ezeggw 的个人主页｜碳基模型观察笔记">
+  <meta name="twitter:description" content="一个怪怪的人类的个人主页：自称 2B 参数的碳基小模型，正在白日梦里做一款达到自己预期的游戏。">
+  <meta name="twitter:image" content="https://ezeggw.github.io/personal-website/image/og-cover.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/wenkai-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/wenkai-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="ezeggw 的个人主页，回到页首">
+        <span class="brand-name">ezeggw</span>
+        <span class="brand-tag" aria-hidden="true">2B</span>
+      </a>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#about">自述</a>
+        <a href="#eval">评测表</a>
+        <a href="#dream">白日梦</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page">
+
+      <!-- ============ 首屏 ============ -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="specimen-line">
+            <span class="specimen-dot" aria-hidden="true"></span>
+            观察档案 No. 02-B
+            <span class="specimen-sep" aria-hidden="true">/</span>
+            建档于 2026 年冬
+          </p>
+          <h1 id="hero-title">
+            <span class="hero-line">一个<mark class="hl">怪怪的</mark></span>
+            <span class="hero-line">人类<span class="hero-period">。</span></span>
+          </h1>
+          <p class="hero-aside">或者说，是个<em class="red-em">高傲</em>的人类。</p>
+          <p class="hero-lead">
+            自称拥有 <strong>2B 参数</strong>的碳基小模型。会吃饭、睡觉、遵循“生物本能”，也在白日梦里做一款达到自己预期的游戏。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">先看自述</a>
+            <a class="btn btn-ghost" href="#eval">翻到评测表</a>
+          </div>
+          <dl class="quick-specs">
+            <div>
+              <dt>物种</dt>
+              <dd>碳基人类</dd>
+            </div>
+            <div>
+              <dt>自称参数</dt>
+              <dd>2B（有待核实）</dd>
+            </div>
+            <div>
+              <dt>当前状态</dt>
+              <dd>运行中，偶尔失眠</dd>
+            </div>
+            <div>
+              <dt>在研课题</dt>
+              <dd>做一款达到预期的游戏</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="specimen">
+            <span class="tape tape-a" aria-hidden="true"></span>
+            <span class="tape tape-b" aria-hidden="true"></span>
+            <button class="photo-swap" id="photoSwap" type="button" aria-label="换一张样本照片" aria-pressed="false">
+              <img class="photo" id="specimenPhoto" src="image/portrait.jpg" alt="ezeggw 的头像：粉色长发、蓝色眼睛、戴着蓝黄发饰的动漫角色，穿粉色运动外套，正张着嘴看向镜头" width="900" height="900" decoding="async">
+            </button>
+            <figcaption class="specimen-caption">
+              <span>样本 02-B</span>
+              <span id="specimenTag" aria-live="polite">碳基 / 人类 / 自称高傲</span>
+            </figcaption>
+            <span class="stamp stamp-watch" aria-hidden="true">
+              <span>观察中</span>
+              <small>NO. 02-B</small>
+            </span>
+          </figure>
+          <p class="specimen-note">
+            <svg class="doodle-arrow" viewBox="0 0 48 32" aria-hidden="true">
+              <path d="M44 28 C 36 14, 24 8, 8 6"/>
+              <path d="M17 1 L7 6 L15 14"/>
+            </svg>
+            <span>这就是那个<br>“2B 参数”的本体</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ 01 自述 ============ -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <header class="section-head">
+          <h2 id="about-title"><span class="h-no">01</span><span>观察对象的自述</span></h2>
+        </header>
+
+        <div class="confession">
+          <p class="salute">朋友你好：</p>
+
+          <div class="note-row">
+            <p>我是一个怪怪的人类，或者说，是个高傲的人类。</p>
+            <aside class="margin-note" style="--tilt:-2deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>自我认知清晰，加一分。</span>
+            </aside>
+          </div>
+
+          <div class="note-row plain">
+            <p>我不算特别有本事，当然也不是一无是处，我会吃饭、睡觉、遵循“生物本能”等等等等。</p>
+          </div>
+
+          <div class="note-row">
+            <p>但我一直对我不太满意，作为一个拥有<mark class="hl">2B参数的碳基小模型</mark>，我不应该只是会这些。</p>
+            <aside class="margin-note" style="--tilt:1.5deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>参数存疑，有待核实。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>我应该会各种主流的运动、会解各种学科的题目、会应付各类各样的人。</p>
+            <aside class="margin-note" style="--tilt:-1.5deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>排球模块，重点观察。</span>
+            </aside>
+          </div>
+
+          <div class="note-row key">
+            <p>更重要的是，可以做出一款<mark class="hl">达到我预期的游戏</mark>。</p>
+            <aside class="margin-note" style="--tilt:-2.5deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>重点！这句要考。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>好吧，想的太美好了。</p>
+            <aside class="margin-note" style="--tilt:3deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>醒醒。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>先不说我的参数有没有2B，要是真的想实现什么就实现，我不就成AI大人了吗？</p>
+            <aside class="margin-note" style="--tilt:-1.5deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>AI 大人：这锅我不背。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>而且，你告诉我你连基本的<u class="red-wavy">排球期末考试</u>都有可能挂科、<u class="red-wavy">专业课实验</u>怎么都做不出来、<u class="red-wavy">天天憋着不跟别人交流说话</u>……</p>
+            <aside class="margin-note" style="--tilt:-2deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>三连暴击，全是实话。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>好吧，做我的白日梦去吧。</p>
+            <aside class="margin-note" style="--tilt:1.5deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>白日梦进行时，请勿打扰。</span>
+            </aside>
+          </div>
+
+          <div class="note-row">
+            <p>前提是能睡得着啊。</p>
+            <aside class="margin-note" style="--tilt:-2deg">
+              <svg class="note-arrow" viewBox="0 0 40 22" aria-hidden="true"><path d="M38 11 C 28 4, 16 4, 4 10 M12 3 L4 10 L13 16"/></svg>
+              <span>失眠实锤，少想一点。</span>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 02 评测表 + 参数调节器 ============ -->
+      <section class="section" id="eval" aria-labelledby="eval-title">
+        <header class="section-head">
+          <h2 id="eval-title"><span class="h-no">02</span><span>碳基模型评测表</span></h2>
+          <p class="section-note">以下结论仅由自述整理，未经任何机构认证。</p>
+        </header>
+
+        <div class="eval-grid">
+          <ul class="eval-list" aria-label="评测维度与结果">
+            <li class="eval-row">
+              <span class="eval-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><path d="M6 19h28c0 8-5.5 13-14 13S6 27 6 19Z"/><path d="M12 15c0-2.5 2.2-2.5 2.2-5M19 14c0-2.5 2.2-2.5 2.2-5M26 15c0-2.5 2.2-2.5 2.2-5"/><path d="M14 34h12"/></svg>
+              </span>
+              <div class="eval-main">
+                <h3>基础生存</h3>
+                <p>会吃饭、睡觉、遵循“生物本能”等等等等。</p>
+              </div>
+              <span class="verdict verdict-ok">运转正常</span>
+            </li>
+
+            <li class="eval-row">
+              <span class="eval-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15"/><path d="M7.5 11.5c6.5 4.5 11.5 12.5 13 23M34.5 13.5c-7 1.2-15.5 5.2-21.5 12.5M19.5 5c4.2 6 6.4 13.5 5.2 23"/></svg>
+              </span>
+              <div class="eval-main">
+                <h3>运动模块</h3>
+                <p>本该会各种主流运动；目前排球期末考试有可能挂科。</p>
+              </div>
+              <span class="verdict verdict-risk">高风险</span>
+            </li>
+
+            <li class="eval-row">
+              <span class="eval-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><path d="M15 6h10M17 6v11L8.5 32c-1.2 2.4.6 4 3 4h17c2.4 0 4.2-1.6 3-4L23 17V6"/><path d="M13 26h14"/><circle class="dot" cx="18" cy="30.5" r="1.1"/><circle class="dot" cx="23" cy="28.5" r="1.2"/></svg>
+              </span>
+              <div class="eval-main">
+                <h3>实验模块</h3>
+                <p>专业课实验怎么都做不出来，原因待排查。</p>
+              </div>
+              <span class="verdict verdict-risk">卡住中</span>
+            </li>
+
+            <li class="eval-row">
+              <span class="eval-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><path d="M7 9h26a2.5 2.5 0 0 1 2.5 2.5v13A2.5 2.5 0 0 1 33 27H21l-7 6v-6H7a2.5 2.5 0 0 1-2.5-2.5v-13A2.5 2.5 0 0 1 7 9Z"/><path d="M12.5 18h.01M19 18h.01M25.5 18h.01" stroke-width="3.2"/></svg>
+              </span>
+              <div class="eval-main">
+                <h3>社交模块</h3>
+                <p>天天憋着不跟别人交流说话，常年低功耗待机。</p>
+              </div>
+              <span class="verdict verdict-low">低功耗</span>
+            </li>
+
+            <li class="eval-row">
+              <span class="eval-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><path d="M13 13h14c4.5 0 7.2 3.4 8.2 8.2l1.2 6c.7 3.6-3.2 6-5.8 3.2L27 26H13l-3.6 4.4c-2.6 2.8-6.5.4-5.8-3.2l1.2-6C5.8 16.4 8.5 13 13 13Z"/><path d="M12 17.5v6M9 20.5h6"/><circle class="dot" cx="26" cy="18.5" r="1.5"/><circle class="dot" cx="29.5" cy="22" r="1.5"/></svg>
+              </span>
+              <div class="eval-main">
+                <h3>白日梦模块</h3>
+                <p>做出一款达到自己预期的游戏，正在超频运行。</p>
+              </div>
+              <span class="verdict verdict-dream">超频中</span>
+            </li>
+          </ul>
+
+          <aside class="tuner" id="tuner" aria-labelledby="tuner-title">
+            <div class="tuner-head">
+              <h3 id="tuner-title">参数调节器</h3>
+              <span class="tuner-badge">非官方认证</span>
+            </div>
+            <p class="tuner-help">拖动滑块，给这个碳基小模型“加参数”，看看会发生什么。</p>
+
+            <div class="tuner-readout">
+              <span class="tuner-readout-label">自称参数</span>
+              <output id="paramValue" for="paramSlider">2B</output>
+            </div>
+
+            <div class="tuner-range">
+              <input type="range" id="paramSlider" min="2" max="100" step="1" value="2" aria-label="自称参数（单位 B）" aria-describedby="paramStatus">
+              <div class="tuner-scale" aria-hidden="true">
+                <span>2B</span>
+                <span>50B</span>
+                <span>100B</span>
+              </div>
+            </div>
+
+            <div class="tuner-meter" id="dreamMeter" role="meter" aria-label="想得太美好指数" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="tuner-meter-fill" id="dreamMeterFill"></span>
+            </div>
+
+            <p class="tuner-status" id="paramStatus" aria-live="polite">符合自述：2B 参数，碳基小模型，目前只会吃饭、睡觉和生物本能。</p>
+            <button type="button" class="tuner-reset" id="paramReset">回到 2B</button>
+            <span class="tuner-stamp" id="tunerStamp" aria-hidden="true">想得太美好</span>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ============ 03 白日梦 ============ -->
+      <section class="section" id="dream" aria-labelledby="dream-title">
+        <header class="section-head">
+          <h2 id="dream-title"><span class="h-no">03</span><span>白日梦立项书</span></h2>
+          <p class="section-note">一本正经地列一下：想做的事，和还没做的事。</p>
+        </header>
+
+        <div class="plan-grid">
+          <div class="plan">
+            <p class="plan-statement">做出一款<mark class="hl">达到我预期</mark>的游戏。</p>
+            <p class="plan-note">—— 目前最想做成的一件事。</p>
+
+            <ul class="checklist" aria-label="白日梦待办清单">
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox" checked>
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">拥有 2B 参数的碳基小模型</span>
+                  <span class="check-note">（自称，参数待核实）</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox">
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">会各种主流运动</span>
+                  <span class="check-note">（先保住排球期末）</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox">
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">会解各种学科的题目</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox">
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">会应付各类各样的人</span>
+                  <span class="check-note">（目前倾向于憋着不说）</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox">
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">做出一款达到自己预期的游戏</span>
+                  <span class="check-note">（加载中……）</span>
+                </label>
+              </li>
+              <li>
+                <label class="check-item">
+                  <input class="check-input" type="checkbox">
+                  <span class="checkbox" aria-hidden="true"></span>
+                  <span class="check-text">今晚早点睡</span>
+                  <span class="check-note">（前提是睡得着）</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="sticky-quote">
+            <span class="quote-tape" aria-hidden="true"></span>
+            <blockquote>先不说我的参数有没有 2B，要是真的想实现什么就实现，我不就成 AI 大人了吗？</blockquote>
+            <figcaption>摘自《个人介绍.docx》</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ 04 联系 ============ -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <header class="section-head">
+          <h2 id="contact-title"><span class="h-no">04</span><span>找到这个人类</span></h2>
+          <p class="section-note">目前公开的入口有两个，其余的洞还没打通。</p>
+        </header>
+
+        <div class="contact-main">
+          <p class="contact-line">想看看这个碳基小模型<br>还在折腾些什么？</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="https://space.bilibili.com/2117877218?spm_id_from=333.1007.0.0" target="_blank" rel="noopener noreferrer">去 B 站找 ezeggw</a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/ezeggw" target="_blank" rel="noopener noreferrer">GitHub 上也有一份</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>© <span id="year">2026</span> ezeggw　本页批注纯属自嘲</p>
+        <a href="#top">回到页首</a>
+      </footer>
+
+    </div>
+  </main>
+</body>
+</html>
